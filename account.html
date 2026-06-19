@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Вход и регистрация — DesignStudio. Войдите в мир кросс-дисциплинарного дизайна.">
+    <title>Вход · Регистрация | DesignStudio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hamburger-menu">
+    <input id="menu__toggle" type="checkbox" />
+    <label class="menu__btn" for="menu__toggle">
+        <span></span>
+    </label>
+    <ul class="menu__box">
+        <li><a class="menu__item" href="index.html">Главная</a></li>
+        <li><a class="menu__item" href="portfolio.html">Портфолио</a></li>
+        <li><a class="menu__item" href="gallery.html">Галерея</a></li>
+        <li><a class="menu__item active" href="account.html">Вход / Регистрация</a></li>
+        <li><a class="menu__item" href="#">Журнал</a></li>
+        <li><a class="menu__item" href="#">Магазин</a></li>
+        <li><a class="menu__item" href="#">Услуги</a></li>
+        <li><a class="menu__item" href="#">Блог</a></li>
+        <li><a class="menu__item" href="#">Контакты</a></li>
+    </ul>
+</div>
+
+<div class="stars" id="starsContainer"></div>
+
+<div class="cats-bottom-left">
+    <img src="images/4.gif" alt="Котик" class="cat-gif cat-1">
+    <img src="images/кошак1.gif" alt="Котик" class="cat-gif cat-2">
+</div>
+
+<div class="cats-bottom-right">
+    <img src="images/кошак2.gif" alt="Котик" class="cat-gif cat-3">
+    <img src="images/кошак3.gif" alt="Котик" class="cat-gif cat-4">
+</div>
+
+<div class="auth-page">
+    <a href="index.html" class="back-home">← На главную</a>
+    
+    <div class="auth-container">
+        <div class="auth-tabs">
+            <button class="tab-btn active" data-form="login">Вход в студию</button>
+            <button class="tab-btn" data-form="register">Создать аккаунт</button>
+        </div>
+
+        <div class="auth-form active-form" id="loginForm">
+            <div class="form-title">Добро пожаловать</div>
+            <div class="form-sub">Войдите в мир Pink Mist эстетики</div>
+
+            <div class="error-message-general" id="loginGeneralError" style="display: none;"></div>
+
+            <div class="input-group" id="loginEmailGroup">
+                <label>Электронная почта</label>
+                <input type="email" id="loginEmail" placeholder="hello@designstudio.com">
+                <div class="error-msg">Введите корректный email</div>
+            </div>
+
+            <div class="input-group" id="loginPassGroup">
+                <label>Пароль</label>
+                <input type="password" id="loginPassword" placeholder="••••••••">
+                <div class="error-msg">Пароль должен содержать минимум 6 символов</div>
+            </div>
+
+            <div class="checkbox-wrapper">
+                <input type="checkbox" id="rememberMe">
+                <label for="rememberMe">Запомнить меня в этом браузере</label>
+            </div>
+
+            <div class="forgot-link">
+                <a href="#" id="forgotPwdLink">Забыли пароль?</a>
+            </div>
+
+            <button class="submit-btn" id="loginBtn">Войти в аккаунт →</button>
+
+            <div class="divider">
+                <span class="divider-line"></span>
+                <span>или через соцсети</span>
+                <span class="divider-line"></span>
+            </div>
+
+            <div class="social-demo">
+                <div class="social-icon">G</div>
+                <div class="social-icon">📱</div>
+                <div class="social-icon">🍏</div>
+            </div>
+
+            <div class="switch-link">
+                Нет аккаунта? <a id="switchToRegister">Зарегистрироваться →</a>
+            </div>
+        </div>
+
+        <div class="auth-form" id="registerForm">
+            <div class="form-title">Создать пространство</div>
+            <div class="form-sub">Станьте частью кросс-дизайн сообщества</div>
+
+            <div class="error-message-general" id="registerGeneralError" style="display: none;"></div>
+
+            <div class="input-group" id="regNameGroup">
+                <label>Имя или псевдоним</label>
+                <input type="text" id="regName" placeholder="Имя / Name">
+                <div class="error-msg">Имя должно содержать минимум 2 символа</div>
+            </div>
+
+            <div class="input-group" id="regEmailGroup">
+                <label>Электронная почта</label>
+                <input type="email" id="regEmail" placeholder="hello@designstudio.com">
+                <div class="error-msg">Введите корректный email</div>
+            </div>
+
+            <div class="input-group" id="regPassGroup">
+                <label>Пароль</label>
+                <input type="password" id="regPassword" placeholder="минимум 6 символов">
+                <div class="error-msg">Пароль должен содержать минимум 6 символов</div>
+            </div>
+
+            <div class="input-group" id="regConfirmGroup">
+                <label>Подтвердите пароль</label>
+                <input type="password" id="regConfirmPassword" placeholder="повторите пароль">
+                <div class="error-msg">Пароли не совпадают</div>
+            </div>
+
+            <div class="checkbox-wrapper">
+                <input type="checkbox" id="agreeTerms">
+                <label for="agreeTerms">Я принимаю <a href="#">правила эстетики</a> и условия обработки данных</label>
+            </div>
+
+            <button class="submit-btn" id="registerBtn">Создать аккаунт →</button>
+
+            <div class="divider">
+                <span class="divider-line"></span>
+                <span>или через соцсети</span>
+                <span class="divider-line"></span>
+            </div>
+
+            <div class="social-demo">
+                <div class="social-icon">G</div>
+                <div class="social-icon">📱</div>
+                <div class="social-icon">🍏</div>
+            </div>
+
+            <div class="switch-link">
+                Уже есть аккаунт? <a id="switchToLogin">Войти →</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="forgot-modal" id="forgotModal">
+    <div class="forgot-overlay"></div>
+    <div class="forgot-container">
+        <button class="forgot-close" id="forgotClose">✕</button>
+        <div class="forgot-title">Восстановление доступа</div>
+        <div class="forgot-sub">Введите email, и мы отправим ссылку для сброса пароля</div>
+        
+        <div class="forgot-message" id="forgotMessage"></div>
+        
+        <div class="forgot-input-group" id="forgotEmailGroup">
+            <label>Электронная почта</label>
+            <input type="email" id="forgotEmail" placeholder="hello@designstudio.com">
+            <div class="error-msg">Введите корректный email</div>
+        </div>
+        
+        <button class="forgot-btn" id="forgotBtn">Отправить ссылку</button>
+        <button class="forgot-back" id="forgotBack">Вернуться ко входу</button>
+    </div>
+</div>
+
+<script>
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const forms = document.querySelectorAll('.auth-form');
+
+    tabBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            tabBtns.forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            
+            const target = this.dataset.form;
+            forms.forEach(form => form.classList.remove('active-form'));
+            document.getElementById(target === 'login' ? 'loginForm' : 'registerForm').classList.add('active-form');
+        });
+    });
+
+    document.getElementById('switchToRegister').addEventListener('click', function(e) {
+        e.preventDefault();
+        tabBtns.forEach(b => b.classList.remove('active'));
+        document.querySelector('.tab-btn[data-form="register"]').classList.add('active');
+        forms.forEach(form => form.classList.remove('active-form'));
+        document.getElementById('registerForm').classList.add('active-form');
+    });
+
+    document.getElementById('switchToLogin').addEventListener('click', function(e) {
+        e.preventDefault();
+        tabBtns.forEach(b => b.classList.remove('active'));
+        document.querySelector('.tab-btn[data-form="login"]').classList.add('active');
+        forms.forEach(form => form.classList.remove('active-form'));
+        document.getElementById('loginForm').classList.add('active-form');
+    });
+
+    const forgotModal = document.getElementById('forgotModal');
+    const forgotPwdLink = document.getElementById('forgotPwdLink');
+    const forgotClose = document.getElementById('forgotClose');
+    const forgotBack = document.getElementById('forgotBack');
+
+    function openForgotModal() {
+        forgotModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        document.getElementById('forgotMessage').className = 'forgot-message';
+        document.getElementById('forgotMessage').style.display = 'none';
+        document.getElementById('forgotEmailGroup').classList.remove('error');
+        document.getElementById('forgotEmail').value = '';
+    }
+
+    function closeForgotModal() {
+        forgotModal.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    forgotPwdLink.addEventListener('click', function(e) {
+        e.preventDefault();
+        openForgotModal();
+    });
+
+    forgotClose.addEventListener('click', closeForgotModal);
+    forgotBack.addEventListener('click', closeForgotModal);
+
+    forgotModal.querySelector('.forgot-overlay').addEventListener('click', closeForgotModal);
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && forgotModal.classList.contains('active')) {
+            closeForgotModal();
+        }
+    });
+
+    document.getElementById('forgotBtn').addEventListener('click', function() {
+        const emailInput = document.getElementById('forgotEmail');
+        const email = emailInput.value.trim();
+        const group = document.getElementById('forgotEmailGroup');
+        const message = document.getElementById('forgotMessage');
+        
+        group.classList.remove('error');
+        message.style.display = 'none';
+        
+        if (!email || !email.includes('@') || !email.includes('.')) {
+            group.classList.add('error');
+            return;
+        }
+        
+        message.className = 'forgot-message success';
+        message.textContent = '✨ Ссылка для восстановления отправлена на ' + email;
+        message.style.display = 'block';
+        
+        setTimeout(closeForgotModal, 3000);
+    });
+
+    document.getElementById('loginBtn').addEventListener('click', function() {
+        const email = document.getElementById('loginEmail').value.trim();
+        const password = document.getElementById('loginPassword').value.trim();
+        const emailGroup = document.getElementById('loginEmailGroup');
+        const passGroup = document.getElementById('loginPassGroup');
+        const error = document.getElementById('loginGeneralError');
+        
+        emailGroup.classList.remove('error');
+        passGroup.classList.remove('error');
+        error.style.display = 'none';
+        
+        let hasError = false;
+        
+        if (!email || !email.includes('@') || !email.includes('.')) {
+            emailGroup.classList.add('error');
+            hasError = true;
+        }
+        
+        if (password.length < 6) {
+            passGroup.classList.add('error');
+            hasError = true;
+        }
+        
+        if (hasError) return;
+        
+        error.textContent = '✅ Вход выполнен! Добро пожаловать в DesignStudio.';
+        error.style.display = 'block';
+        error.style.background = '#E8F0E6';
+        error.style.color = '#2d6a4f';
+        error.style.borderLeftColor = '#2d6a4f';
+        
+        setTimeout(() => {
+            window.location.href = 'index.html';
+        }, 1500);
+    });
+
+    document.getElementById('registerBtn').addEventListener('click', function() {
+        const name = document.getElementById('regName').value.trim();
+        const email = document.getElementById('regEmail').value.trim();
+        const password = document.getElementById('regPassword').value.trim();
+        const confirm = document.getElementById('regConfirmPassword').value.trim();
+        const terms = document.getElementById('agreeTerms').checked;
+        
+        const nameGroup = document.getElementById('regNameGroup');
+        const emailGroup = document.getElementById('regEmailGroup');
+        const passGroup = document.getElementById('regPassGroup');
+        const confirmGroup = document.getElementById('regConfirmGroup');
+        const error = document.getElementById('registerGeneralError');
+        
+        [nameGroup, emailGroup, passGroup, confirmGroup].forEach(g => g.classList.remove('error'));
+        error.style.display = 'none';
+        
+        let hasError = false;
+        
+        if (name.length < 2) {
+            nameGroup.classList.add('error');
+            hasError = true;
+        }
+        
+        if (!email || !email.includes('@') || !email.includes('.')) {
+            emailGroup.classList.add('error');
+            hasError = true;
+        }
+        
+        if (password.length < 6) {
+            passGroup.classList.add('error');
+            hasError = true;
+        }
+        
+        if (password !== confirm) {
+            confirmGroup.classList.add('error');
+            hasError = true;
+        }
+        
+        if (!terms) {
+            error.textContent = '⚠️ Пожалуйста, примите условия обработки данных';
+            error.style.display = 'block';
+            return;
+        }
+        
+        if (hasError) return;
+        
+        error.textContent = '🎉 Аккаунт создан! Добро пожаловать в мир Pink Mist.';
+        error.style.display = 'block';
+        error.style.background = '#E8F0E6';
+        error.style.color = '#2d6a4f';
+        error.style.borderLeftColor = '#2d6a4f';
+        
+        setTimeout(() => {
+            window.location.href = 'index.html';
+        }, 1500);
+    });
+
+    (function createStars() {
+        const container = document.getElementById('starsContainer');
+        if (!container) return;
+        
+        const starSymbols = ['✦', '✧', '•', '❖', '✶', '⁕'];
+        const starClasses = ['star-small', 'star-medium', 'star-large'];
+        const positions = [];
+        
+        for (let i = 0; i < 35; i++) {
+            const star = document.createElement('div');
+            star.className = 'star ' + starClasses[Math.floor(Math.random() * starClasses.length)];
+            star.textContent = starSymbols[Math.floor(Math.random() * starSymbols.length)];
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = (Math.random() * 8) + 's';
+            container.appendChild(star);
+        }
+        
+        for (let i = 0; i < 20; i++) {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.animationDelay = (Math.random() * 5) + 's';
+            sparkle.style.width = (Math.random() * 3 + 2) + 'px';
+            sparkle.style.height = sparkle.style.width;
+            container.appendChild(sparkle);
+        }
+    })();
+</script>
+
+</body>
+</html>

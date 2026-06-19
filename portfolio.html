@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Портфолио DesignStudio — интерьеры, графика, веб-дизайн и мода в уникальной палитре Pink Mist.">
+    <meta name="keywords" content="портфолио дизайн, интерьер, графика, веб-дизайн, мода, Pink Mist, кросс-дисциплинарный дизайн">
+    <meta name="author" content="DesignStudio">
+    <title>Портфолио | DesignStudio</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23D38C9D'/%3E%3Cpath d='M30,25 L70,25 L70,75 L30,75 Z' fill='none' stroke='%23F7DAE7' stroke-width='3.5'/%3E%3Ccircle cx='50' cy='50' r='14' fill='%23A55166'/%3E%3Cpath d='M35,45 L65,45 M50,35 L50,65' stroke='%23E2B4C1' stroke-width='2.5'/%3E%3C/svg%3E">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars" id="starsContainer"></div>
+
+    <div class="cats-bottom-left">
+        <img src="images/4.gif" alt="Котик" class="cat-gif cat-1">
+    </div>
+    <div class="cats-bottom-right">
+        <img src="images/кошак3.gif" alt="Котик" class="cat-gif cat-3">
+    </div>
+
+    <div class="hamburger-menu">
+        <input id="menu__toggle" type="checkbox" />
+        <label class="menu__btn" for="menu__toggle">
+            <span></span>
+        </label>
+        <ul class="menu__box">
+            <li><a class="menu__item" href="index.html">Главная</a></li>
+            <li><a class="menu__item active" href="portfolio.html">Портфолио</a></li>
+            <li><a class="menu__item" href="gallery.html">Галерея</a></li>
+            <li><a class="menu__item" href="account.html">Вход / Регистрация</a></li>
+            <li><a class="menu__item" href="#">Журнал</a></li>
+            <li><a class="menu__item" href="#">Магазин</a></li>
+            <li><a class="menu__item" href="#">Услуги</a></li>
+            <li><a class="menu__item" href="#">Блог</a></li>
+            <li><a class="menu__item" href="#">Контакты</a></li>
+        </ul>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="index.html" title="DesignStudio — главная">
+                    <div class="logo-icon" aria-label="Логотип студии">DS</div>
+                    <span>DESIGN</span><span>STUDIO</span>
+                </a>
+            </div>
+            <ul class="main-nav desktop-nav">
+                <li class="nav-item"><a href="index.html" class="nav-link">Главная</a></li>
+                <li class="nav-item"><a href="portfolio.html" class="nav-link active">Портфолио</a></li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Галерея</a></li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Журнал</a>
+                    <ul class="submenu">
+                        <li><a href="#">Интерьер</a></li>
+                        <li><a href="#">Графика</a></li>
+                        <li><a href="#">Веб-дизайн</a></li>
+                        <li><a href="#">Одежда</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Магазин</a>
+                    <ul class="submenu">
+                        <li><a href="#">Постеры</a></li>
+                        <li><a href="#">Декор</a></li>
+                        <li><a href="#">Цифровые товары</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="#" class="nav-link">Услуги</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Блог</a></li>
+            </ul>
+            <div class="header-actions">
+                <button class="icon-btn" title="Поиск">🔍</button>
+                <a href="account.html" class="icon-btn" title="Личный кабинет">👤</a>
+                <button class="icon-btn" title="Корзина">🛒</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="portfolio-header">
+                <h1>Портфолио работ</h1>
+                <p>Погрузитесь в мир кросс-дисциплинарного дизайна. Каждый проект — уникальная история в оттенках Pink Mist, рассказанная через форму, цвет и смысл.</p>
+            </div>
+            
+            <div class="filter-section">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Все проекты</button>
+                    <button class="filter-btn" data-filter="interior">Интерьер</button>
+                    <button class="filter-btn" data-filter="graphic">Графика</button>
+                    <button class="filter-btn" data-filter="web">Веб-дизайн</button>
+                    <button class="filter-btn" data-filter="fashion">Мода</button>
+                </div>
+            </div>
+            
+            <div class="portfolio-grid" id="portfolioGrid">
+                <div class="portfolio-item" data-category="interior">
+                    <div class="portfolio-img">
+                        <img src="images/кватира.jpg" alt="Квартира в Pink Mist" onerror="this.src='https://placehold.co/600x400/F7DAE7/A55166?text=Интерьер'">
+                        <span class="portfolio-category">Интерьер</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>«Rose Mood» — Квартира в Pink Mist</h3>
+                        <p>Нежный интерьер для молодой пары в центре Москвы. Розовый туман, бархат и много света.</p>
+                        <a href="#" class="portfolio-link">Смотреть проект →</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="graphic">
+                    <div class="portfolio-img">
+                        <img src="images/айдентика.jpg" alt="Айдентика Rubypetals" onerror="this.src='https://placehold.co/600x400/E2B4C1/A55166?text=Графика'">
+                        <span class="portfolio-category">Графика</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Айдентика «Rubypetals Beauty»</h3>
+                        <p>Полный ребрендинг косметического бренда. От логотипа до упаковки — визуальная философия.</p>
+                        <a href="#" class="portfolio-link">Смотреть проект →</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-img">
+                        <img src="images/сайт.jpg" alt="Сайт дизайн-студии" onerror="this.src='https://placehold.co/600x400/D38C9D/FFF?text=Веб'">
+                        <span class="portfolio-category">Веб-дизайн</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Сайт «Bloom Studio»</h3>
+                        <p>Адаптивный сайт для дизайн-студии. Плавные анимации и нежная цветовая палитра.</p>
+                        <a href="#" class="portfolio-link">Смотреть проект →</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="fashion">
+                    <div class="portfolio-img">
+                        <img src="images/капсула.jpg" alt="Капсула Cherry Soda" onerror="this.src='https://placehold.co/600x400/A55166/FFF?text=Мода'">
+                        <span class="portfolio-category">Мода</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Капсула «Cherry Soda»</h3>
+                        <p>Лимитированная коллекция одежды. Принты, которые щиплет язык, и силуэты на каждый день.</p>
+                        <a href="#" class="portfolio-link">Смотреть проект →</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="interior">
+                    <div class="portfolio-img">
+                        <img src="images/интееерь.jpg" alt="Bubblegum Brutalism" onerror="this.src='https://placehold.co/600x400/F7DAE7/A55166?text=Интерьер'">
+                        <span class="portfolio-category">Интерьер</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>«Bubblegum Brutalism»</h3>
+                        <p>Лофт в стиле «вареный бетон и пудровый зефир». Смелое сочетание текстур и оттенков.</p>
+                        <a href="#" class="portfolio-link">Смотреть проект →</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="graphic">
+                    <div class="portfolio-img">
+                        <img src="images/плакатыграф.jpg" alt="Плакаты Pink Grid" onerror="this.src='https://placehold.co/600x400/E2B4C1/A55166?text=Графика'">
+                        <span class="portfolio-category">Графика</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Плакаты «Pink Grid»</h3>
+                        <p>Серия типографических плакатов для выставки современного искусства. Минимализм и розовая эстетика.</p>
+                        <a href="#" class="portfolio-link">Смотреть проект →</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-img">
+                        <img src="images/приложение.jpg" alt="Мобильное приложение" onerror="this.src='https://placehold.co/600x400/D38C9D/FFF?text=Веб'">
+                        <span class="portfolio-category">Веб-дизайн</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Приложение «Cherry Delivery»</h3>
+                        <p>UI/UX для сервиса доставки цветов. Нежность в каждом касании, удобство в каждом жесте.</p>
+                        <a href="#" class="portfolio-link">Смотреть проект →</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="fashion">
+                    <div class="portfolio-img">
+                        <img src="images/принтпппп.jpg" alt="Принт Mist Dream" onerror="this.src='https://placehold.co/600x400/A55166/FFF?text=Мода'">
+                        <span class="portfolio-category">Мода</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Принт «Mist Dream»</h3>
+                        <p>Авторский принт для капсульной коллекции уличной одежды. Туманные грёзы в ткани.</p>
+                        <a href="#" class="portfolio-link">Смотреть проект →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="seo-text" style="text-align: center; background: linear-gradient(125deg, #E2B4C1, #F7DAE7);">
+                <p style="font-size: 1.1rem;">Вдохновлены нашими работами?</p>
+                <p>Давайте создадим что-то красивое вместе. <a href="#" style="color: #A55166; font-weight: 600;">Обсудить проект →</a></p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <h4>DesignStudio</h4>
+                    <p class="footer-description">Мы не делаем дизайн. Мы создаём миры. В оттенках, которые хочется носить с собой.</p>
+                    <p class="footer-contact">+375 (29) 432-10-20</p>
+                    <p class="footer-contact">hello@designstudio.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <a href="index.html">Главная</a>
+                    <a href="portfolio.html">Портфолио</a>
+                    <a href="gallery.html">Галерея</a>
+                    <a href="account.html">Вход / Регистрация</a>
+                    <a href="#">Журнал</a>
+                    <a href="#">Магазин</a>
+                    <a href="#">Услуги</a>
+                    <a href="#">Блог</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Помощь</h4>
+                    <a href="#">Доставка и оплата</a>
+                    <a href="#">Как заказать</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Контакты</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Соцсети</h4>
+                    <a href="#" rel="nofollow">Telegram</a>
+                    <a href="#" rel="nofollow">Instagram*</a>
+                    <a href="#" rel="nofollow">Behance</a>
+                    <a href="#" rel="nofollow">Pinterest</a>
+                    <a href="http://www.bartc.by" target="_blank" rel="nofollow" class="footer-college-link">БТК</a>
+                    <a href="sitemap.xml" target="_blank" class="footer-sitemap-link">Карта сайта</a>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                © 2026 DesignStudio | Автор: Валерия Дизайнер | <a href="about.html" style="color: #E2B4C1; text-decoration: none;">О разработчике</a> | <a href="privacy.html" style="color: #E2B4C1; text-decoration: none;">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const items = document.querySelectorAll('.portfolio-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const filter = this.dataset.filter;
+
+                    items.forEach(item => {
+                        if (filter === 'all' || item.dataset.category === filter) {
+                            item.classList.remove('hide');
+                            item.style.animation = 'none';
+                            requestAnimationFrame(() => {
+                                item.style.animation = 'fadeInUp 0.5s ease forwards';
+                            });
+                        } else {
+                            item.classList.add('hide');
+                        }
+                    });
+                });
+            });
+
+            const starsContainer = document.getElementById('starsContainer');
+            if (starsContainer) {
+                const starSymbols = ['✦', '✧', '•', '❖', '✶'];
+                const starClasses = ['star-small', 'star-medium', 'star-large'];
+                for (let i = 0; i < 30; i++) {
+                    const star = document.createElement('div');
+                    star.className = 'star ' + starClasses[Math.floor(Math.random() * starClasses.length)];
+                    star.textContent = starSymbols[Math.floor(Math.random() * starSymbols.length)];
+                    star.style.left = Math.random() * 100 + '%';
+                    star.style.top = Math.random() * 100 + '%';
+                    star.style.animationDelay = (Math.random() * 8) + 's';
+                    starsContainer.appendChild(star);
+                }
+                for (let i = 0; i < 15; i++) {
+                    const sparkle = document.createElement('div');
+                    sparkle.className = 'sparkle';
+                    sparkle.style.left = Math.random() * 100 + '%';
+                    sparkle.style.top = Math.random() * 100 + '%';
+                    sparkle.style.animationDelay = (Math.random() * 5) + 's';
+                    starsContainer.appendChild(sparkle);
+                }
+            }
+        })();
+    </script>
+
+</body>
+</html>
